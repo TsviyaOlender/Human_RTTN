@@ -160,4 +160,5 @@ If you use this code, please cite the manuscript above. The full reference will 
 
 ## License and contact
 
-*To be added.*
+This code is distributed under the MIT License. See the
+[LICENSE](LICENSE) file for details.
