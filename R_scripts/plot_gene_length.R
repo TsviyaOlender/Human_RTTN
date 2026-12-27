@@ -7,13 +7,13 @@ library(patchwork)
 # Settings
 ###############################################################
 # rot20
-input_file="results2_rot20/DEresults_reference_no40_rot20_21jan26.csv"
+input_file="input_files/DEresults_reference_rot20_21jan26.csv"
 line_name="g20"
 # 10F
 #input_file="results1_10F/DEresults_reference_no40_10F_12jan26.csv"
 #line_name="g10F"
 
-gene_info_file="gene_length.txt"
+gene_info_file="input_files/gene_length.txt"
 what_to_plot='gene_len'   # or 'CDS_len', 'UTR5_len', 'utr3_len'
 ###############################################################
 # Functions
