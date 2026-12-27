@@ -8,10 +8,10 @@ source("DEseq2_interaction_functions.R")
 ##############################################################
 norm_method='luciferase' #'cpm','luciferase',deseq2'
 # infiles,outfiles
-count_matrix_file="countsMatrix_rot20_no40S.txt"
-metadata="conditions_no40S_rot20.txt"
+count_matrix_file="countsMatrix_rot20.txt"
+metadata="conditions_rot20.txt"
 #############################################################
-out_all_results="DEresults_reference_no40_rot20_21jan26.csv"
+out_all_results="DEresults_reference_rot20_21jan26.csv"
 total_pass_filter="total_rot20_vs_B_pass_21jan26.csv"
 polysome_pass_filter="DEresults_pass_filter_rot20_21jan26.csv"
 vst_trasformation_file="DEresults_vst_values_rot20_21jan26.csv"
