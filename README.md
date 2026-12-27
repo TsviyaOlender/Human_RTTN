@@ -57,7 +57,6 @@ Input data are not included in this repository. Place the files in the repositor
 | `conditions_no40S_rot20.txt` | 1 | One row per sample, in the same order as the count columns, with `genotype` (`B`, `g20`), `fraction` (`TOTAL`, `f80S`, `LP`, `HP`) and `luciferase` (spike-in signal) |
 | `all_human_caninical_nuc.fasta.txt` | 2 | Human canonical coding sequences, with headers in the form `>ENSG...\|SYMBOL` |
 | `gene_length.txt` | 5 | Columns `gene`, `UTR5_len`, `utr3_len`, `CDS_len` |
-| `results1_10F/`, `results2_rot20/` | 3, 5–7 | Folders for the differential expression tables from step 1 |
 
 ## Running the analysis
 
