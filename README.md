@@ -34,7 +34,6 @@ RNA was sequenced from total lysate and three sucrose-gradient fractions, with t
 | 5 | `calc_gc_content.R` | Compares GC content | |
 | 8 | `calc_ribo_efficiency.R` | Calculates a ribosome-loading score per gene | |
 
-Steps 4–7 are independent of each other. `count_usage.o.R` is an earlier version of `count_usage.R`, kept for reference.
 
 ## Requirements
 
