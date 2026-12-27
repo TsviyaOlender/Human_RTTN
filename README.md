@@ -28,12 +28,11 @@ RNA was sequenced from total lysate and three sucrose-gradient fractions, with t
 | --- | --- | --- | --- |
 | 1 | `DEseq_interaction.R` | Finds transcripts whose fraction association changes in the mutant | Fig. 3 |
 | | `DEseq2_interaction_functions.R` | Functions used by step 1 | |
-| 2 | `clean_genome_library.R` | Keeps the longest coding sequence per gene | |
-| 3 | `count_usage.R` | Compares codon usage of up and down genes with all genes | Supplementary Table 1 |
-| 4 | `figure_for_manuscript.R` | Draws codon usage scatter plots | |
-| 5 | `plot_gene_length.R` | Compares transcript lengths | Fig. 3m,n |
-| 6 | `calc_gc_content.R` | Compares GC content | |
-| 7 | `calc_ribo_efficiency.R` | Calculates a ribosome-loading score per gene | |
+| 2 | `count_usage.R` | Compares codon usage of up and down genes with all genes | Supplementary Table 1 |
+| 3 | `figure_for_manuscript.R` | Draws codon usage scatter plots | |
+| 4 | `plot_gene_length.R` | Compares transcript lengths | Fig. 3m,n |
+| 5 | `calc_gc_content.R` | Compares GC content | |
+| 8 | `calc_ribo_efficiency.R` | Calculates a ribosome-loading score per gene | |
 
 Steps 4–7 are independent of each other. `count_usage.o.R` is an earlier version of `count_usage.R`, kept for reference.
 
