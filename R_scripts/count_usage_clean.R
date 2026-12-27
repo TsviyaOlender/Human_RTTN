@@ -15,7 +15,7 @@ library(Biostrings)
 # Settings
 ################################################################################
 # rot20
-de_file   <- "results2_rot20/DEresults_reference_no40_rot20_21jan26.csv"
+de_file   <- "input_files/DEresults_reference_rot20_21jan26.csv"
 contrasts <- c("g20_80SvsTotal", "g20_LPvsTotal", "g20_HPvsTotal")
 
 # Optional: drop genes that also pass in these contrasts.
