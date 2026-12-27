@@ -31,8 +31,6 @@ RNA was sequenced from total lysate and three sucrose-gradient fractions, with t
 | 2 | `count_usage_clean.R` | Compares codon usage of up and down genes with all genes | Supplementary Table 1 |
 | 3 | `figure_for_manuscript.R` | Draws codon usage scatter plots | |
 | 4 | `plot_gene_length.R` | Compares transcript lengths | Fig. 3m,n |
-| 5 | `calc_ribo_efficiency.R` | Calculates a ribosome-loading score per gene | |
-
 
 ## Requirements
 
@@ -115,20 +113,6 @@ print(p2)
 ### 5. Transcript length
 
 `plot_gene_length.R` compares total transcript length (5′ UTR + coding sequence + 3′ UTR) between all genes, up genes and down genes, using violin plots and two-sided Wilcoxon rank-sum tests. Each panel selects its own genes (80S, LP and HP), and columns are found by name. The number of genes and the p-values are printed for each panel. To switch between the rot20 and 10F lines, change `input_file` and `line_name` at the top. Set `what_to_plot` to `CDS_len`, `UTR5_len` or `utr3_len` to compare one part of the transcript.
-
-### 7. Ribosome loading
-
-```bash
-Rscript calc_ribo_efficiency.R
-```
-
-Mean normalized counts, plus 1, are combined into one score per gene and genotype:
-
-```text
-RiboLoad = (1 × 80S + 3 × LP + 10 × HP) / Total
-```
-
-The output, `RiboLoad_20_14Apr26.csv`, has the control score (`load_b`), the mutant score (`load_mut`) and the contrast columns.
 
 ## Column positions
 
