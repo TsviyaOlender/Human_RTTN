@@ -1,6 +1,6 @@
 # Polysome-seq analysis of RTTN-mutant human brain organoids
 
-R scripts for the polysome-seq analysis in:
+R scripts for the analyses in:<br>
 
 > Hadar A\*, Draganova K\*, *et al.*, Götz M\*\*, Reiner O\*\*. **RTTN moonlights beyond the centrosome to control ribosome biogenesis and tRNA modification in human brain organoids.** Manuscript in preparation.
 
