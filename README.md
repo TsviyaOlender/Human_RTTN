@@ -44,12 +44,11 @@ Step 1 needs an internet connection, because it gets gene types from Ensembl thr
 
 ## Input files
 
-Input data are not included in this repository. Place the files in the repository root, unless a folder is given.
 
 | File | Used in step | Format |
 | --- | --- | --- |
-| `countsMatrix_rot20_no40S.txt` | 1 | Raw counts, with a `Gene` column and one column per sample |
-| `conditions_no40S_rot20.txt` | 1 | One row per sample, in the same order as the count columns, with `genotype` (`B`, `g20`), `fraction` (`TOTAL`, `f80S`, `LP`, `HP`) and `luciferase` (spike-in signal) |
+| `countsMatrix_rot20.txt` | 1 | Raw counts, with a `Gene` column and one column per sample |
+| `conditions_rot20.txt` | 1 | One row per sample, in the same order as the count columns, with `genotype` (`B`, `g20`), `fraction` (`TOTAL`, `f80S`, `LP`, `HP`) and `luciferase` (spike-in signal) |
 | `all_human_caninical_nuc.fasta.txt` | 2 | Human canonical coding sequences, with headers in the form `>ENSG...\|SYMBOL` |
 | `gene_length.txt` | 5 | Columns `gene`, `UTR5_len`, `utr3_len`, `CDS_len` |
 
