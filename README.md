@@ -112,22 +112,6 @@ print(p2)
 
 `plot_gene_length.R` compares total transcript length (5′ UTR + coding sequence + 3′ UTR) between all genes, up genes and down genes, using violin plots and two-sided Wilcoxon rank-sum tests. Each panel selects its own genes (80S, LP and HP), and columns are found by name. The number of genes and the p-values are printed for each panel. To switch between the rot20 and 10F lines, change `input_file` and `line_name` at the top. Set `what_to_plot` to `CDS_len`, `UTR5_len` or `utr3_len` to compare one part of the transcript.
 
-## Column positions
-
-Steps 3, 6 and 7 select columns by number, and the numbers depend on the layout of the table. The positions for step 3 are given in that section; those for steps 6 and 7 are below. **Check them before each run**, for example with `names(de)`.
-
-| Table layout | 80S pass, direction | LP | HP |
-| --- | --- | --- | --- |
-| Written by step 1 (first column is a row number) | 63, 64 | 70, 71 | 77, 78 |
-| Rearranged rot20 table (first column is `Gene`) | 60, 61 | 66, 67 | 72, 73 |
-
-- `calc_ribo_efficiency.R` is set up for the rearranged rot20 table. The replicate columns for the step 1 layout are listed in its comments under `10f`. The contrast columns copied by `de[,56:91]` must be changed too.
-- `calc_gc_content.R` selects genes only once, so all three panels show the same genes despite their 80S, LP and HP titles. To compare fractions, set `i` and `j` and select the genes again before each panel.
-
-## Data availability
-
-Sequencing data: *accession number to be added.*
-
 ## Citation
 
 If you use this code, please cite the manuscript above. The full reference will be added on publication.
