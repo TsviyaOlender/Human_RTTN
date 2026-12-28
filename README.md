@@ -16,7 +16,6 @@ RNA was sequenced from total lysate and three sucrose-gradient fractions, with t
 | --- | --- |
 | `B` | Control |
 | `g20`, `rot20` | RTTN<sup>C27Y</sup> |
-| `10F` | Second RTTN-mutant line |
 | `TOTAL` | Total RNA |
 | `f80S` | Monosomes (80S) |
 | `LP` | Light polysomes |
